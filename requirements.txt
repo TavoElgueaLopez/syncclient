@@ -1,5 +1,5 @@
 cffi==1.9.1
-cryptography==1.5.3
+cryptography==50.0.0
 enum34==1.1.6
 hawkauthlib==0.1.1
 idna==2.1
@@ -9,7 +9,7 @@ pyasn1==0.1.9
 PyBrowserID==0.11.0
 pycparser==2.17
 PyFxA==0.3.0
-requests==2.12.1
+requests==2.33.0
 requests-hawk==1.0.0
 six==1.10.0
 WebOb==1.6.3
